@@ -1,0 +1,2 @@
+Actualmente gracias a nuesto servicio WEB no tienes la necesidad de hacer una instalacion, simplemente entra en [www.youtube.com].
+Si te decides por la instalacion, tanto en Android (Play Store) como en IOs (App Store), podras descargar la ultima version disponibe para tu smartphon.

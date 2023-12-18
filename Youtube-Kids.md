@@ -12,7 +12,7 @@ YouTube Kids es una versión de la plataforma de videos YouTube diseñada espec�
 
 6. **Filtrado de Anuncios**: YouTube Kids filtra los anuncios para asegurar que sean apropiados para los niños. Además, no permite anuncios personalizados dirigidos a usuarios específicos.
 
-7.** Experiencia de Reproducción sin Conexión**: Los niños pueden descargar ciertos videos para verlos sin conexión, lo que es útil cuando no hay acceso a una conexión a Internet.
+7. **Experiencia de Reproducción sin Conexión**: Los niños pueden descargar ciertos videos para verlos sin conexión, lo que es útil cuando no hay acceso a una conexión a Internet.
 
 8. **Disponibilidad en Diferentes Plataformas**: YouTube Kids está disponible en varias plataformas, incluyendo dispositivos móviles, tabletas y algunos televisores inteligentes, lo que facilita el acceso para los niños en diferentes dispositivos.
 

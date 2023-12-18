@@ -1,1 +1,1 @@
-###En esta wiki encontraras toda la informacion que necesitas sobre nuestra aplicacion Youtube!
+¡En esta wiki encontraras toda la informacion que necesitas sobre nuestra aplicacion Youtube!
